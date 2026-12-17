@@ -71,6 +71,10 @@ Then run `npm run lint`, `npm run typecheck`, `npm test` and `npm run build`
 once before your first release.
 
 
+## Scripts
+
+`npm run build` (tsup, ESM + CJS + types), `dev` (tsup watch), `clean`, `test` / `test:ci` / `test:watch` (Jest, jsdom), `lint` (ESLint, zero warnings), `typecheck`, `changeset`. CI runs lint, typecheck, test and build on Node 24 and 26; the Release workflow runs on Node 26.
+
 ## Release (Changesets)
 
 - Add a changeset: `npm run changeset`
