@@ -48,7 +48,7 @@ still somewhere in your package.
 - [ ] `src/server.ts` - an optional second entrypoint, published as
       `<pkg>/server`. **If you do not need it, removing the file is not
       enough** - also drop the `./server` block from `exports` in
-      `package.json` and the second config object in `tsup.config.ts`, or the
+      `package.json` and the `server` entry in `tsup.config.ts`, or the
       build fails on a missing entry
 - [ ] `package.json` - `exports`, `main`, `module`, `types` only need editing if
       you change entrypoint names or add a third
