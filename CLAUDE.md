@@ -43,7 +43,7 @@ CI order: lint, typecheck, test:ci, build.
 ## Gotchas
 
 - Removing `src/server.ts` also requires dropping the `./server` export in `package.json` and the
-  second config object in `tsup.config.ts`, otherwise the build fails.
+  `server` entry in `tsup.config.ts`, otherwise the build fails.
 - `tests/index.test.ts` asserts on the placeholder constant; replace it together with `src/index.ts`.
 - The first npm publish must be manual (`npm publish --access public`) before a trusted publisher can be added.
 - Placeholders to replace: `your-org`, `your-scope`, `YEAR`, `TODO` (package.json, `.changeset/config.json`, LICENSE, issue template).
